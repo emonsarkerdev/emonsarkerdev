@@ -5,11 +5,11 @@
   <a href="https://www.freelancer.com/u/emongd"><strong>Work with me ↗</strong></a>
 </p>
 
-I’m **Emon**, a designer and developer in Bangladesh. I build websites, web apps, Windows software, Android apps and games, and I design how they look.
+I’m **Emon**, a designer and developer in Bangladesh. I build websites, AI tools, web apps, Windows software, Android apps and games, and I design how they look.
 
-| Websites | Web apps | Windows software | Android apps | Games |
-| --- | --- | --- | --- | --- |
-| [Tarrowby](#websites)<br>[Iva Marlo](#websites)<br>[Halvorne](#websites)<br>[Fairlatch](#websites)<br>[Northspan](#websites)<br>[Duskwell](#websites) | [Deckhand](#web-apps)<br>[Ledgerly](#web-apps) | [Orbit Desktop](#windows-software)<br>[CT Hub](#windows-software)<br>[VeloDrop](#windows-software)<br>[CT Download Manager](#windows-software) | [Orbit Link](#android-apps) | [ByteBari](#games) |
+| Websites | AI tools | Web apps | Windows software | Android apps | Games |
+| --- | --- | --- | --- | --- | --- |
+| [Tarrowby](#websites)<br>[Iva Marlo](#websites)<br>[Halvorne](#websites)<br>[Fairlatch](#websites)<br>[Northspan](#websites)<br>[Duskwell](#websites) | [Ask the Shop](#ai-tools)<br>[Clean Cut](#ai-tools) | [Deckhand](#web-apps)<br>[Ledgerly](#web-apps) | [Orbit Desktop](#windows-software)<br>[CT Hub](#windows-software)<br>[VeloDrop](#windows-software)<br>[CT Download Manager](#windows-software) | [Orbit Link](#android-apps) | [ByteBari](#games) |
 
 ## Websites
 
@@ -89,6 +89,34 @@ An online lamp store, from the first screen to a finished order. Visitors switch
 
 <sub>E-commerce concept. The store is made up and orders are samples.</sub>
 
+## AI tools
+
+<a href="https://huggingface.co/spaces/emondev/ask-the-shop"><img src="https://emonsarkerdev.github.io/shots/askshop.jpg" width="100%" alt="Ask the Shop: a customer asks for something under $150 for the garden and a portable lamp moves to the front"></a>
+
+### [Ask the Shop ↗](https://huggingface.co/spaces/emondev/ask-the-shop)
+
+An AI assistant for online stores. Customers ask in their own words, and it answers from the store’s own rules or moves the right product to the front.
+
+- Understood 85 of 100 test questions at the first try, and asks back when unsure
+- Never makes up a price or a promise
+- Paste your own product list and try it at once
+- Runs in the browser, with no server and no cost per question
+
+<sub>The lamp shop is a concept. The test questions were written with AI, not taken from customers.</sub>
+
+<a href="https://huggingface.co/spaces/emondev/clean-cut"><img src="https://emonsarkerdev.github.io/shots/cleancut.jpg" width="100%" alt="Clean Cut: orange headphones, half on the old background and half on a clean pink one"></a>
+
+### [Clean Cut ↗](https://huggingface.co/spaces/emondev/clean-cut)
+
+Drop in product photos and get them back on a clean background, in the size a store needs. An AI model does the cutting out.
+
+- Up to 40 photos at a time, saved as one zip file
+- Sizes for Amazon, Shopify, Instagram and stories
+- Background colours picked to suit the product
+- Photos never leave your own device
+
+<sub>The sample photos were made with AI. Cutting out uses the open ormbg model.</sub>
+
 ## Web apps
 
 <a href="https://emonsarkerdev.github.io/admin-deckhand/"><img src="https://emonsarkerdev.github.io/shots/deckhand.jpg" width="100%" alt="Deckhand dashboard with running projects, weekly hours and project status"></a>
@@ -149,7 +177,7 @@ Puts your phone on your PC screen over home Wi-Fi. Scan the code on the PC the f
 
 ### ByteBari
 
-Start an AI company in a rooftop room in Old Dhaka. Hire a team, take contracts and grow until you can go public. In Bangla and English, for Windows and the browser, and it plays offline.
+Start an AI company in a rooftop room in Old Dhaka. Hire a team, take contracts and grow until you can go public. It runs on Windows and in the browser, and plays offline.
 
 ## Live online stores
 
@@ -170,6 +198,7 @@ Start an AI company in a rooftop room in Old Dhaka. Hire a team, take contracts 
 ## Tools I use
 
 **Web** &nbsp; HTML · CSS · JavaScript · WordPress · WooCommerce · Elementor  
+**AI** &nbsp; Transformers.js · ONNX models that run in the browser  
 **Software and apps** &nbsp; C# · WPF · Java for Android · Electron  
 **Design** &nbsp; Illustrator · Photoshop · Lightroom
 
