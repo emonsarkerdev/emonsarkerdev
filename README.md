@@ -9,9 +9,22 @@ I’m **Emon**, a designer and developer in Bangladesh. I build websites, web ap
 
 | Websites | Web apps | Windows software | Android apps | Games |
 | --- | --- | --- | --- | --- |
-| [Fairlatch](#websites)<br>[Northspan](#websites)<br>[Duskwell](#websites) | [Ledgerly](#web-apps) | [Orbit Desktop](#windows-software)<br>[CT Hub](#windows-software)<br>[VeloDrop](#windows-software)<br>[CT Download Manager](#windows-software) | [Orbit Link](#android-apps) | [ByteBari](#games) |
+| [Halvorne](#websites)<br>[Fairlatch](#websites)<br>[Northspan](#websites)<br>[Duskwell](#websites) | [Ledgerly](#web-apps) | [Orbit Desktop](#windows-software)<br>[CT Hub](#windows-software)<br>[VeloDrop](#windows-software)<br>[CT Download Manager](#windows-software) | [Orbit Link](#android-apps) | [ByteBari](#games) |
 
 ## Websites
+
+<a href="https://emonsarker591-creator.github.io/business-halvorne/"><img src="https://emonsarker591-creator.github.io/shots/halvorne.jpg" width="100%" alt="Halvorne: a consultant in a dark blazer and red scarf beside the words Grow without losing the plot"></a>
+
+### [Halvorne ↗](https://emonsarker591-creator.github.io/business-halvorne/)
+
+A business website for a consulting company, complete from the first screen to the footer. Photos, services and projects move with the scroll.
+
+- Opening slider with three messages
+- Service cards that stack, and projects that travel sideways as you scroll
+- Four project stories and three articles, each with its own link
+- Prices with a monthly or up-front switch, and a form to pick a time for a call
+
+<sub>Business concept. The company is made up and the photos were made with AI.</sub>
 
 <a href="https://emonsarker591-creator.github.io/realestate-fairlatch/"><img src="https://emonsarker591-creator.github.io/shots/fairlatch.jpg" width="100%" alt="Fairlatch: a 3D town by the sea with twelve homes for sale"></a>
 
