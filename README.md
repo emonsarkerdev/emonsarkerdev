@@ -13,34 +13,45 @@ I’m **Emon**, a web and brand designer in Bangladesh. I help small businesses 
 
 ## Interactive projects
 
-I use HTML, CSS, JavaScript and Canvas to build product pages and browser tools. Open any of these independent projects to try it.
+Open any image to try the live project. I built these independent projects with HTML, CSS, JavaScript, SVG and Canvas.
 
-<table>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/fizzby.html">Fizzby ↗</a></strong> &nbsp;·&nbsp; Soda shop<br>Mix a six-pack and customise your bag.</td>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/vellaro.html">Vellaro ↗</a></strong> &nbsp;·&nbsp; Classic cars<br>Inspect a restoration and build a brief.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/ledgerly.html">Ledgerly ↗</a></strong> &nbsp;·&nbsp; Invoicing<br>Create an invoice, add tax and print it.</td>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/planroom.html">Planroom ↗</a></strong> &nbsp;·&nbsp; Interiors<br>Arrange a room in 2D and 3D.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/threadwing.html">Threadwing ↗</a></strong> &nbsp;·&nbsp; Embroidery<br>Recolour 3,318 stitches and export SVG.</td>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/cuepath.html">Cuepath ↗</a></strong> &nbsp;·&nbsp; Stage lighting<br>Mix eight lights and time the transitions.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/lunito.html">Lunito ↗</a></strong> &nbsp;·&nbsp; Spanish lessons<br>Practise phrases and save a wordbook.</td>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/orriven.html">Orriven ↗</a></strong> &nbsp;·&nbsp; Watch design<br>Compare four cities on a live dial.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/layerlift.html">Layerlift ↗</a></strong> &nbsp;·&nbsp; 3D modelling<br>Explore a vessel one layer at a time.</td>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/hushair.html">Hushair ↗</a></strong> &nbsp;·&nbsp; Smart home<br>Schedule mist on a virtual humidifier.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/nivara.html">Nivara ↗</a></strong> &nbsp;·&nbsp; Wedding invitation<br>Open the envelope and prepare a reply.</td>
-<td width="50%" valign="top"><strong><a href="https://emonsarker591-creator.github.io/cruxden.html">Cruxden ↗</a></strong> &nbsp;·&nbsp; Climbing gym<br>Trace a route and plan a session.</td>
-</tr>
-</table>
+### Shops, brands and events
+
+<p align="center">
+  <a href="https://emonsarker591-creator.github.io/fizzby.html"><img src="./preview-fizzby.jpg" width="404" alt="Fizzby — Browse flavours, mix a citrus six-pack and personalise the gift box."></a>
+  <a href="https://emonsarker591-creator.github.io/vellaro.html"><img src="./preview-vellaro.jpg" width="404" alt="Vellaro — Inspect a classic car, choose paint and upholstery and export a build brief."></a>
+</p>
+
+<p align="center">
+  <a href="https://emonsarker591-creator.github.io/orriven.html"><img src="./preview-orriven.jpg" width="404" alt="Orriven — Style a mechanical watch, compare time zones and save a collection."></a>
+  <a href="https://emonsarker591-creator.github.io/nivara.html"><img src="./preview-nivara.jpg" width="404" alt="Nivara — Open the invitation, follow an illustrated venue map and save your itinerary."></a>
+</p>
+
+### Tools for creative studios
+
+<p align="center">
+  <a href="https://emonsarker591-creator.github.io/planroom.html"><img src="./preview-planroom.jpg" width="404" alt="Planroom — Furnish a room in 2D and 3D, edit finishes and compare costs."></a>
+  <a href="https://emonsarker591-creator.github.io/ledgerly.html"><img src="./preview-ledgerly.jpg" width="404" alt="Ledgerly — Quote a project, create invoices and manage client balances."></a>
+</p>
+
+<p align="center">
+  <a href="https://emonsarker591-creator.github.io/threadwing.html"><img src="./preview-threadwing.jpg" width="404" alt="Threadwing — Stitch an embroidered motif or monogram and export vector artwork."></a>
+  <a href="https://emonsarker591-creator.github.io/cuepath.html"><img src="./preview-cuepath.jpg" width="404" alt="Cuepath — Aim the lights, edit a cue sequence and play a show."></a>
+</p>
+
+### Learning, sport and connected products
+
+<p align="center">
+  <a href="https://emonsarker591-creator.github.io/lunito.html"><img src="./preview-lunito.jpg" width="404" alt="Lunito — Learn Spanish with nine lessons, flashcards and typing practice."></a>
+  <a href="https://emonsarker591-creator.github.io/cruxden.html"><img src="./preview-cruxden.jpg" width="404" alt="Cruxden — Trace a climbing route, compare passes and plan a session."></a>
+</p>
+
+<p align="center">
+  <a href="https://emonsarker591-creator.github.io/layerlift.html"><img src="./preview-layerlift.jpg" width="404" alt="Layerlift — Build a vessel layer by layer and download a 3D model."></a>
+  <a href="https://emonsarker591-creator.github.io/hushair.html"><img src="./preview-hushair.jpg" width="404" alt="Hushair — Set a virtual home scene and build schedules for three rooms."></a>
+</p>
+
+<p align="center"><a href="https://emonsarker591-creator.github.io/#work"><strong>Browse all 12 projects ↗</strong></a> &nbsp; · &nbsp; <a href="https://www.freelancer.com/u/emongd">Discuss your project</a></p>
 
 ## Client work
 
