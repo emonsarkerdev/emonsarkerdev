@@ -11,6 +11,22 @@
 
 I’m **Emon**, a web and brand designer in Bangladesh. I help small businesses bring their products online. I design the packaging, retouch the photos and build the store in WordPress and WooCommerce.
 
+## Live websites
+
+<p align="center">
+  <a href="https://efroff.com"><img src="./live-efroff.jpg" width="404" alt="E.F. ROFF fragrance store on desktop and phone"></a>
+  <a href="https://clicktara.com"><img src="./live-clicktara.jpg" width="404" alt="ClickTara gadget store on desktop and phone"></a>
+</p>
+
+- **[E.F. ROFF](https://efroff.com)** — Fragrance store. Landing pages, product image editing, payment and checkout fixes, and SEO setup.
+- **[ClickTara](https://clicktara.com)** — Gadget store in Bangladesh. Custom WooCommerce theme and plugin, with Bangla banners and a separate phone layout.
+
+> “amazing work. full understanding of what needs to be done. and fast delivery”
+>
+> — Eugene, E.F. ROFF landing page and image editing
+
+**[5.0 / 5 from 19 reviews on Freelancer](https://www.freelancer.com/u/emongd)** · December 2026
+
 ## Interactive projects
 
 Open any image to try the live project. I built these independent projects with HTML, CSS, JavaScript, SVG and Canvas.
@@ -52,18 +68,6 @@ Open any image to try the live project. I built these independent projects with 
 </p>
 
 <p align="center"><a href="https://emonsarker591-creator.github.io/#work"><strong>Browse all 12 projects ↗</strong></a> &nbsp; · &nbsp; <a href="https://www.freelancer.com/u/emongd">Discuss your project</a></p>
-
-## Client work
-
-- **[E.F. ROFF](https://www.freelancer.com/projects/graphic-design/ROFF-Landing-Page-Design-Image)** — Fragrance landing page design and image editing.
-- **[E-commerce checkout](https://www.freelancer.com/projects/graphic-design/Payment-Gateway-Integration-Checkout)** — Payment gateway integration and checkout fixes.
-- **[Website SEO](https://www.freelancer.com/projects/graphic-design/Website-SEO-Setup-Optimization)** — Search setup and on-page optimisation.
-
-> “amazing work. full understanding of what needs to be done. and fast delivery”
->
-> — Eugene, E.F. ROFF landing page and image editing
-
-**[5.0 / 5 from 19 reviews on Freelancer](https://www.freelancer.com/u/emongd)** · December 2026
 
 ## Tools I use
 
