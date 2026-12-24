@@ -9,9 +9,35 @@ I’m **Emon**, a designer and developer in Bangladesh. I build websites, web ap
 
 | Websites | Web apps | Windows software | Android apps | Games |
 | --- | --- | --- | --- | --- |
-| [Halvorne](#websites)<br>[Fairlatch](#websites)<br>[Northspan](#websites)<br>[Duskwell](#websites) | [Ledgerly](#web-apps) | [Orbit Desktop](#windows-software)<br>[CT Hub](#windows-software)<br>[VeloDrop](#windows-software)<br>[CT Download Manager](#windows-software) | [Orbit Link](#android-apps) | [ByteBari](#games) |
+| [Tarrowby](#websites)<br>[Iva Marlo](#websites)<br>[Halvorne](#websites)<br>[Fairlatch](#websites)<br>[Northspan](#websites)<br>[Duskwell](#websites) | [Deckhand](#web-apps)<br>[Ledgerly](#web-apps) | [Orbit Desktop](#windows-software)<br>[CT Hub](#windows-software)<br>[VeloDrop](#windows-software)<br>[CT Download Manager](#windows-software) | [Orbit Link](#android-apps) | [ByteBari](#games) |
 
 ## Websites
+
+<a href="https://emonsarker591-creator.github.io/construction-tarrowby/"><img src="https://emonsarker591-creator.github.io/shots/tarrowby.jpg" width="100%" alt="Tarrowby: two builders in yellow vests on a high steel frame, looking over a town at sunrise"></a>
+
+### [Tarrowby ↗](https://emonsarker591-creator.github.io/construction-tarrowby/)
+
+A website for a construction company. A library rises from bare ground as visitors scroll, and they can work out a rough price and finish date for their own building.
+
+- Five building stages that match exactly, with a week counter
+- Price and time finder for four kinds of buildings
+- Five project pages with filters, each with its own link
+- Visit form that already knows the price you worked out
+
+<sub>Construction concept. The company is made up and the photos were made with AI.</sub>
+
+<a href="https://emonsarker591-creator.github.io/portfolio-ivamarlo/"><img src="https://emonsarker591-creator.github.io/shots/ivamarlo.jpg" width="100%" alt="Iva Marlo: a smiling designer in a blue jacket in front of a giant name on yellow"></a>
+
+### [Iva Marlo ↗](https://emonsarker591-creator.github.io/portfolio-ivamarlo/)
+
+A personal portfolio for a product designer. The name stretches behind the portrait, four products take over the screen one by one, and a pencil sketch turns into the finished kettle.
+
+- Four full-screen projects, each opening with its own shape
+- Slider from sketch to finished product
+- Prices that open one by one, with time and cost
+- A brief you fill in like a sentence, ready to copy
+
+<sub>Portfolio concept. The designer and products are made up and the pictures were made with AI.</sub>
 
 <a href="https://emonsarker591-creator.github.io/business-halvorne/"><img src="https://emonsarker591-creator.github.io/shots/halvorne.jpg" width="100%" alt="Halvorne: a consultant in a dark blazer and red scarf beside the words Grow without losing the plot"></a>
 
@@ -64,6 +90,18 @@ An online lamp store, from the first screen to a finished order. Visitors switch
 <sub>E-commerce concept. The store is made up and orders are samples.</sub>
 
 ## Web apps
+
+<a href="https://emonsarker591-creator.github.io/admin-deckhand/"><img src="https://emonsarker591-creator.github.io/shots/deckhand.jpg" width="100%" alt="Deckhand dashboard with running projects, weekly hours and project status"></a>
+
+### [Deckhand ↗](https://emonsarker591-creator.github.io/admin-deckhand/)
+
+An admin panel for project teams. It shows what is running, what is late and who has too much to do, and every task, date and number can be changed.
+
+- Project table with filters, bulk changes and CSV export
+- Task board and timeline that you drag
+- Team workload with a warning above 40 hours
+- Colours, spacing, menu and dark mode to choose
+- Search with Ctrl K, and undo for every change
 
 <a href="https://emonsarker591-creator.github.io/ledgerly/"><img src="https://emonsarker591-creator.github.io/shots/ledgerly.jpg" width="100%" alt="Ledgerly dashboard with income, overdue invoices and a monthly chart"></a>
 
