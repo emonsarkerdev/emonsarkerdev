@@ -9,9 +9,22 @@ I’m **Emon**, a designer and developer in Bangladesh. I build websites, web ap
 
 | Websites | Web apps | Windows software | Android apps | Games |
 | --- | --- | --- | --- | --- |
-| [Northspan](#websites)<br>[Duskwell](#websites) | [Ledgerly](#web-apps) | [Orbit Desktop](#windows-software)<br>[CT Hub](#windows-software)<br>[VeloDrop](#windows-software)<br>[CT Download Manager](#windows-software) | [Orbit Link](#android-apps) | [ByteBari](#games) |
+| [Fairlatch](#websites)<br>[Northspan](#websites)<br>[Duskwell](#websites) | [Ledgerly](#web-apps) | [Orbit Desktop](#windows-software)<br>[CT Hub](#windows-software)<br>[VeloDrop](#windows-software)<br>[CT Download Manager](#windows-software) | [Orbit Link](#android-apps) | [ByteBari](#games) |
 
 ## Websites
+
+<a href="https://emonsarker591-creator.github.io/realestate-fairlatch/"><img src="https://emonsarker591-creator.github.io/shots/fairlatch.jpg" width="100%" alt="Fairlatch: a 3D town by the sea with twelve homes for sale"></a>
+
+### [Fairlatch ↗](https://emonsarker591-creator.github.io/realestate-fairlatch/)
+
+A real estate website, from finding a home to booking the visit. Visitors pick a home on a 3D town map, turn its floor plan around and see where the sun comes in at any hour.
+
+- Search by area, price, bedrooms and features, with the map and list in step
+- Twelve home pages with 3D floor plans and real sun angles
+- Monthly cost, affordability and valuation calculators
+- Compare homes, save them, and book a day and time
+
+<sub>Real estate concept. The agency, town and homes are made up.</sub>
 
 <a href="https://emonsarker591-creator.github.io/corporate-northspan/"><img src="https://emonsarker591-creator.github.io/shots/northspan.jpg" width="100%" alt="Northspan home page: a cable bridge at sunset"></a>
 
